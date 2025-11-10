@@ -1,7 +1,5 @@
 [DMA Queue ASM68K download link](https://web.archive.org/web/20251110184813/https://drive.google.com/file/d/1z9nt6JY5lp1QLbVE7LjZvyb0c523bIWX/view?usp=drivesdk)
 
-Certainly! Here's a well-formatted and organized version of your instructions, including the code snippets with proper indentation and comments for clarity:
-
 ### Integrating `DMA Queue.asm` into `sonic.asm`
 
 1. **Save the File**
