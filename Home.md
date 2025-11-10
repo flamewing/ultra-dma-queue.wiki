@@ -1,4 +1,4 @@
-**Ultra DMA Queue (by Flamewing)**
+# **Ultra DMA Queue (by Flamewing)**
 
 The Ultra DMA Queue is an assembly language routine for the Sega Genesis that provides a highly optimized method for managing the console's DMA transfers. Developed by programmer **Flamewing**, it is widely used within the Genesis homebrew and ROM hacking communities, particularly in projects involving the Sonic the Hedgehog games.
 
